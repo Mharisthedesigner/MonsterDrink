@@ -1,0 +1,196 @@
+/*---------------------Roots-----------------*/
+
+:root {
+    ---green: #BEF209;
+    ---white: #ffffff;
+    ---black: #000000;
+    ---border: #e5e5e5;
+}
+
+/*---------------------Roots-----------------*/
+
+
+.product {
+    background-color: transparent;
+    margin-top: 800px;
+}
+
+.product .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.product .heading h1 {
+    font-size: 80px;
+    color: var(---white);
+    text-align: center;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+.product .container .productbox .data .image {
+    width: 450px;
+    height: 180px;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    border-radius: 20px;
+}
+
+.product .container .productbox .data .image img {
+    margin-bottom: 20px;
+}
+
+.product .container .productbox .data #orangebox {
+    background: linear-gradient(180deg, #F09326, #F3952A);
+}
+
+.product .container .productbox .data #greenbox {
+    background: linear-gradient(180deg, #759F00, #FDFD02);
+}
+
+.product .container .productbox .data #bluebox {
+    background: linear-gradient(180deg, #00A7C5, #D7F9FF);
+}
+
+.product .container .productbox .data h1 {
+    color: var(---white);
+    font-size: 40px;
+    font-weight: 400;
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+
+
+
+
+@media (max-width:1490px) {
+    .product .container .productbox .data .image {
+        width: 400px;
+        height: 180px;
+    }
+}
+
+@media (max-width:1366px) {
+    .product .container .productbox .data .image {
+        width: 350px;
+        height: 180px;
+    }
+
+    .product .container .productbox .data h1 {
+        font-size: 30px;
+        margin-top: 20px;
+    }
+
+    .product .container .productbox .data .image img {
+        width: 55%;
+    }
+}
+
+@media (max-width:1120px) {
+    .product .container .productbox .data .image {
+        width: 300px;
+        height: 140px;
+    }
+
+    .product .container .productbox .data h1 {
+        font-size: 30px;
+        margin-top: 20px;
+    }
+}
+
+@media (max-width:1000px) {
+    .product{
+        margin-top: 400px;
+    }
+}
+
+@media (max-width:950px) {
+    .product .container .productbox .data .image {
+        width: 250px;
+        height: 110px;
+    }
+
+    .product .container .productbox .data h1 {
+        font-size: 22px;
+        margin-top: 10px;
+    }
+}
+
+@media (max-width:850px) {
+    .product .container {
+        display: block;
+    }
+
+    .product .container .productbox {
+        margin-bottom: 650px;
+    }
+
+    .product .container .productbox .data .image {
+        width: 100%;
+    }
+
+    .product .container .productbox .data h1 {
+        font-size: 50px;
+        margin-top: 10px;
+    }
+
+    .product .container .productbox .data .image img {
+        width: 30%;
+    }
+    .product{
+        margin-top: 700px;
+    }
+}
+
+@media (max-width:700px) {
+    .product{
+        margin-top: 600px;
+    }
+}
+
+@media (max-width:550px) {
+    .product{
+        margin-top: 400px;
+    }
+}
+
+@media (max-width:460px) {
+    .product .container .productbox {
+        margin-bottom: 350px;
+    }
+
+    .product {
+        margin-top: 300px;
+    }
+
+}
+
+
+@media (max-width:420px) {
+
+    .product .container .productbox .data h1 {
+        font-size: 35px;
+        margin-top: 10px;
+    }
+
+    .product .container .productbox {
+        margin-bottom: 300px;
+    }
+
+}
+
+
+
+@media (max-width:400px) {
+
+    .product .container .productbox {
+        margin-bottom: 250px;
+    }
+
+    .product {
+        margin-top: 250px;
+    }
+}
